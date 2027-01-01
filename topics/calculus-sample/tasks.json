@@ -1,0 +1,11 @@
+[
+  { "id": "factor-order", "l": "1-1", "title": "Order the steps", "task": "You want the limit of (x² − 49)/(x − 7) as x approaches 7. Put the steps in order.",
+    "steps": ["Put in 7 and see that it gives 0/0", "Factor the top into (x − 7)(x + 7)", "Cancel (x − 7)", "Put 7 into x + 7", "Answer 14"], "why": "You only factor after you know that putting the number in doesn't work." },
+  { "id": "trip", "l": "2-1", "title": "Read a trip", "task": "The table shows how far a cyclist has gone. Use it to answer each question.",
+    "show": ["minutes   0    10    20    30", "km        0     4     9     9"],
+    "items": [
+      { "p": "Average speed over the first 10 minutes, in km per minute", "a": "0.4", "options": ["0.4", "4", "2.5"], "why": "4 km divided by 10 minutes." },
+      { "p": "When was the cyclist fastest?", "a": "From 10 to 20 minutes", "options": ["From 0 to 10 minutes", "From 10 to 20 minutes", "From 20 to 30 minutes"], "why": "5 km in 10 minutes is the largest change." },
+      { "p": "What was the speed from 20 to 30 minutes?", "a": "Zero", "options": ["Zero", "0.9", "9"], "why": "The distance didn't change." }
+    ] }
+]

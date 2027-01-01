@@ -1,0 +1,26 @@
+{
+  "title": "Calculus sample",
+  "short": "Calc sample",
+  "description": "A two-lesson sample that shows every part of a study app.",
+  "hidden": true,
+  "icon": "curve",
+  "color": "#7fd6ff",
+  "math": true,
+  "exam": false,
+  "areas": [{ "name": "Limits" }, { "name": "Derivatives" }],
+  "tip": "Worth remembering",
+  "game": {
+    "name": "Problem solver",
+    "round": "set",
+    "intro": "Work through a problem one step at a time. Good steps lead to the answer, and bad ones send you the wrong way.",
+    "meter": "Off track",
+    "tags": ["Not the best step", "That goes wrong"],
+    "end": ["Solved", "Solved, with a detour", "Lost the trail"]
+  },
+  "drill": { "name": "Rules at a glance" },
+  "credit": "A free study aid with original lessons and questions.",
+  "checked": "January 1, 2027",
+  "links": [
+    ["Calculus Volume 1", "OpenStax, free textbook", "https://openstax.org/details/books/calculus-volume-1"]
+  ]
+}
